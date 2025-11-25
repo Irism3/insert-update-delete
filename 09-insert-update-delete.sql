@@ -1,0 +1,3 @@
+Select 
+	ContactName
+From Suppliers
